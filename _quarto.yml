@@ -2,18 +2,18 @@ project:
   type: website
 
 website:
-  title: "Your_Name - Data Science Portfolio"
+  title: "Kaden Hansen - Data Science Portfolio"
   favicon: Images/favicon.png
   back-to-top-navigation: true
-  repo-url: https://github.com/username/username.github.io
+  repo-url: https://github.com/kadench/kadench.github.io
   #repo-actions: [issue] #if you want to allow others to report issues on your site uncomment this line
 
   page-footer: 
     border: true
-    left: "Your_Name 2024©"
+    left: "Kaden Hansen 2026©"
     right: 
       - icon: linkedin
-        href: Your_LinkedIn_URL
+        href: https://www.linkedin.com/in/kaden-hansen2
 
   navbar:
     background: primary
@@ -42,7 +42,7 @@ website:
   sidebar: 
     - title: "Data Cleansing"
       style: "docked"
-      background: light
+      background: dark
       contents:
         - text: "Data Cleansing"
           file: cleansing.qmd
@@ -64,7 +64,7 @@ website:
         - text: "---"
     - title: "Data Exploration"
       style: "docked"
-      background: light
+      background: dark
       contents:
         - text: "Data Exploration"
           file: exploration.qmd
@@ -86,7 +86,7 @@ website:
         - text: "---"
     - title: "Story Telling"
       style: "docked"
-      background: light
+      background: dark
       contents:
         - text: "Story Telling"
           file: story_telling.qmd
@@ -108,7 +108,7 @@ website:
         - text: "---"
     - title: "Machine Learning"
       style: "docked"
-      background: light
+      background: dark
       contents:
         - text: "Machine Learning"
           file: ml.qmd
@@ -130,7 +130,7 @@ website:
         - text: "---"
     - title: "Full Stack"
       style: "docked"
-      background: light
+      background: dark
       contents:
         - text: "Full Stack"
           file: full_stack.qmd
@@ -152,7 +152,7 @@ website:
         - text: "---"
     - title: "Competition"
       style: "docked"
-      background: light
+      background: dark
       contents:
         - text: "Competition"
           file: competition.qmd
