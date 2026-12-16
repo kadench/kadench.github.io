@@ -44,44 +44,44 @@
   {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
+    "title": "Kaden Hansen’s Resume",
     "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page  | Download PDF\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "Computer Science student focused on automation, data, and practical software solutions.\n\nhansenkaden22@gmail.com | (208) 403-8550 | LinkedIn | Download PDF\n\n\n\nStudying Computer Science at Brigham Young University–Idaho while building practical projects with Python, SQL, web technologies, and automation tools.\n\n\nPython, SQL, HTML, CSS, JavaScript, data tools, Quarto, Git, GitHub, and PowerShell.\n\n\n\nAutomation, data analysis, machine learning, full-stack development, and improving workflows through software.\n\n\n\n\nSeptember 2022 - Present Brigham Young University–Idaho\n\nBachelor’s Degree in Computer Science\n3.5 GPA\n\nAugust 2019 - May 2022 Madison Senior High School\n\nHigh School Diploma\n\n\n\n\nFebruary 2025 - Present Media Metadata & Subtitle Toolkit\nPython · Whisper · CUDA · Mutagen · Excel\n\nReplaced repetitive, file-by-file metadata work with Python tools for retrieval, backup, and editing; used a custom-built toolkit to correct metadata for 10,000+ files in a hands-on workflow.\nCreated a folder-based subtitle workflow using Whisper and CUDA, with language detection and timestamped SRT or JSON output.\nImplemented initial retrieval and backup features, guided AI-assisted extensions, and resolved installation, file organization, and connection issues.\n\nFebruary 2025 - Present Home Lab & Family Media Services\nWindows · Jellyfin · Tailscale · Pi-hole · Docker · Homer\n\nMade music and audiobooks accessible on home Wi-Fi and remotely through Tailscale; configured Pi-hole DNS aliases for easier navigation.\nContinuously maintain and expand services set up for 10+ family members, including three frequent users; fix bugs, help users connect, and organize services in a Homer dashboard.\nDeveloping a Docker-hosted Tailscale setup and AI-assisted Q&A board to guide family onboarding (work in progress).\n\nFebruary 2025 - Present Playnite Usage Tracking Integration\nPython · ActivityWatch Local API · LiteDB\n\nConnected ActivityWatch usage data to Playnite LiteDB records to provide launch links without native tracking.\nBuilt startup automation with readable logs that has run reliably for approximately 20 months.\n\n\n\n\nJune 2021 - August 2021 FatCats, Rexburg, ID\n\n\n\nDesigned and implemented a cleaning schedule for 3+ team members, restructuring daily workflow and improving efficiency.\nGuided 2–3 coworkers through unfamiliar tasks and procedures, supporting accurate and consistent work practices.\nServiced 4 types of public spaces and surfaces, including glass doors, restrooms, game rooms, and movie theaters, using established cleaning procedures.\nEvaluated daily facility needs and adjusted cleaning priorities in response to changing operational demands.\nPartnered with 4+ coworkers to assess facility needs, establish cleaning priorities, and coordinate shared responsibilities.\n\nJune 2020 - August 2020 Countrywide Valley Store, Rexburg, ID\n\n\n\n\nDisinfected fuel pumps daily using designated cleaning supplies and established safety procedures.\nMonitored merchandise availability and maintained product accessibility by replenishing shelves following deliveries.\nEnhanced daily merchandise presentation by arranging products across retail shelves to improve visibility and accessibility.\nRevised product prices and shelf labels to reflect retail pricing changes and improve information accuracy.\n\nJune 2019 - August 2019 Pizza Pie Cafe, Rexburg, ID\n\n\n\n\nLed commercial dishwasher operations to clean and sanitize dishes, utensils, and kitchen equipment.\nPracticed food safety, sanitation, and cleaning procedures throughout each shift to maintain a hygienic kitchen environment.\nCollaborated with 5–6 kitchen staff members to prioritize equipment cleaning and support uninterrupted food service.\nStreamlined kitchen equipment accessibility by arranging clean dishes and utensils for efficient retrieval by staff.\nOrganized systems for 4 end-of-shift cleaning and inspection tasks, including clearing sinks, wiping counters, organizing wash trays, and checking dishwasher detergent levels.\n\n\n\n\n\n\nLanguages & Libraries: Python, SQL, HTML, CSS, JavaScript, Polars, Scikit-learn, Lets-Plot, Tkinter\nTools & Systems: Git, GitHub, VS Code, Quarto, PowerShell, CMD, JSON, YAML, FFmpeg"
   },
   {
     "objectID": "resume.html#currently",
     "href": "resume.html#currently",
-    "title": "Isaac Newtons’s CV",
+    "title": "Kaden Hansen’s Resume",
     "section": "",
-    "text": "Standing on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples."
+    "text": "Studying Computer Science at Brigham Young University–Idaho while building practical projects with Python, SQL, web technologies, and automation tools.\n\n\nPython, SQL, HTML, CSS, JavaScript, data tools, Quarto, Git, GitHub, and PowerShell.\n\n\n\nAutomation, data analysis, machine learning, full-stack development, and improving workflows through software."
   },
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
+    "title": "Kaden Hansen’s Resume",
     "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
+    "text": "September 2022 - Present Brigham Young University–Idaho\n\nBachelor’s Degree in Computer Science\n3.5 GPA\n\nAugust 2019 - May 2022 Madison Senior High School\n\nHigh School Diploma"
   },
   {
-    "objectID": "resume.html#awards",
-    "href": "resume.html#awards",
-    "title": "Isaac Newtons’s CV",
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Kaden Hansen’s Resume",
     "section": "",
-    "text": "2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France"
+    "text": "February 2025 - Present Media Metadata & Subtitle Toolkit\nPython · Whisper · CUDA · Mutagen · Excel\n\nReplaced repetitive, file-by-file metadata work with Python tools for retrieval, backup, and editing; used a custom-built toolkit to correct metadata for 10,000+ files in a hands-on workflow.\nCreated a folder-based subtitle workflow using Whisper and CUDA, with language detection and timestamped SRT or JSON output.\nImplemented initial retrieval and backup features, guided AI-assisted extensions, and resolved installation, file organization, and connection issues.\n\nFebruary 2025 - Present Home Lab & Family Media Services\nWindows · Jellyfin · Tailscale · Pi-hole · Docker · Homer\n\nMade music and audiobooks accessible on home Wi-Fi and remotely through Tailscale; configured Pi-hole DNS aliases for easier navigation.\nContinuously maintain and expand services set up for 10+ family members, including three frequent users; fix bugs, help users connect, and organize services in a Homer dashboard.\nDeveloping a Docker-hosted Tailscale setup and AI-assisted Q&A board to guide family onboarding (work in progress).\n\nFebruary 2025 - Present Playnite Usage Tracking Integration\nPython · ActivityWatch Local API · LiteDB\n\nConnected ActivityWatch usage data to Playnite LiteDB records to provide launch links without native tracking.\nBuilt startup automation with readable logs that has run reliably for approximately 20 months."
   },
   {
-    "objectID": "resume.html#publications",
-    "href": "resume.html#publications",
-    "title": "Isaac Newtons’s CV",
+    "objectID": "resume.html#work-experience",
+    "href": "resume.html#work-experience",
+    "title": "Kaden Hansen’s Resume",
     "section": "",
-    "text": "1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001"
+    "text": "June 2021 - August 2021 FatCats, Rexburg, ID\n\n\n\nDesigned and implemented a cleaning schedule for 3+ team members, restructuring daily workflow and improving efficiency.\nGuided 2–3 coworkers through unfamiliar tasks and procedures, supporting accurate and consistent work practices.\nServiced 4 types of public spaces and surfaces, including glass doors, restrooms, game rooms, and movie theaters, using established cleaning procedures.\nEvaluated daily facility needs and adjusted cleaning priorities in response to changing operational demands.\nPartnered with 4+ coworkers to assess facility needs, establish cleaning priorities, and coordinate shared responsibilities.\n\nJune 2020 - August 2020 Countrywide Valley Store, Rexburg, ID\n\n\n\n\nDisinfected fuel pumps daily using designated cleaning supplies and established safety procedures.\nMonitored merchandise availability and maintained product accessibility by replenishing shelves following deliveries.\nEnhanced daily merchandise presentation by arranging products across retail shelves to improve visibility and accessibility.\nRevised product prices and shelf labels to reflect retail pricing changes and improve information accuracy.\n\nJune 2019 - August 2019 Pizza Pie Cafe, Rexburg, ID\n\n\n\n\nLed commercial dishwasher operations to clean and sanitize dishes, utensils, and kitchen equipment.\nPracticed food safety, sanitation, and cleaning procedures throughout each shift to maintain a hygienic kitchen environment.\nCollaborated with 5–6 kitchen staff members to prioritize equipment cleaning and support uninterrupted food service.\nStreamlined kitchen equipment accessibility by arranging clean dishes and utensils for efficient retrieval by staff.\nOrganized systems for 4 end-of-shift cleaning and inspection tasks, including clearing sinks, wiping counters, organizing wash trays, and checking dishwasher detergent levels."
   },
   {
-    "objectID": "resume.html#occupation",
-    "href": "resume.html#occupation",
-    "title": "Isaac Newtons’s CV",
+    "objectID": "resume.html#technical-skills",
+    "href": "resume.html#technical-skills",
+    "title": "Kaden Hansen’s Resume",
     "section": "",
-    "text": "1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "Languages & Libraries: Python, SQL, HTML, CSS, JavaScript, Polars, Scikit-learn, Lets-Plot, Tkinter\nTools & Systems: Git, GitHub, VS Code, Quarto, PowerShell, CMD, JSON, YAML, FFmpeg"
   },
   {
     "objectID": "Machine_Learning/project5.html",
