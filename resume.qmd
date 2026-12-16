@@ -1,91 +1,115 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Kaden Hansen's Resume
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Kaden Hansen
+Computer Science student focused on automation, data, and practical software solutions.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
+<a href="mailto:hansenkaden22@gmail.com">hansenkaden22@gmail.com</a>
+| <a href="https://www.linkedin.com/in/kadenhansen2">LinkedIn</a>
+| <a href="https://kadench.github.io/resume.pdf">Download PDF</a>
 </div>
 
 
 ## Currently
 
-Standing on the shoulders of giants
+Studying Computer Science at Brigham Young University–Idaho while building practical projects with Python, SQL, web technologies, and automation tools.
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Python, SQL, HTML, CSS, JavaScript, data tools, Quarto, Git, GitHub, and PowerShell.
 
 
 ### Research interests
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+Automation, data analysis, machine learning, full-stack development, and improving workflows through software.
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`September 2022 - Present`
+__Brigham Young University–Idaho__
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- Bachelor's Degree in Computer Science
+- 3.5 GPA
 
-- Sizar
+`August 2019 - May 2022`
+__Madison Senior High School__
 
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+- High School Diploma
 
 
+## Projects
 
-## Awards
+`February 2025 - Present`
+__Media Metadata & Subtitle Toolkit__
 
-`2012`
-President, *Royal Society*, London, UK
+**Python · Whisper · CUDA · Mutagen · Excel**
 
-Associate, *French Academy of Science*, Paris, France
+- Replaced repetitive, file-by-file metadata work with Python tools for retrieval, backup, and editing; used a custom-built toolkit to correct metadata for 10,000+ files in a hands-on workflow.
+- Created a folder-based subtitle workflow using Whisper and CUDA, with language detection and timestamped SRT or JSON output.
+- Implemented initial retrieval and backup features, guided AI-assisted extensions, and resolved installation, file organization, and connection issues.
 
+`February 2025 - Present`
+__Home Lab & Family Media Services__
 
+**Windows · Jellyfin · Tailscale · Pi-hole · Docker · Homer**
 
-## Publications
+- Made music and audiobooks accessible on home Wi-Fi and remotely through Tailscale; configured Pi-hole DNS aliases for easier navigation.
+- Continuously maintain and expand services set up for 10+ family members, including three frequent users; fix bugs, help users connect, and organize services in a Homer dashboard.
+- Developing a Docker-hosted Tailscale setup and AI-assisted Q&A board to guide family onboarding (work in progress).
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+`February 2025 - Present`
+__Playnite Usage Tracking Integration__
 
-### Journals
+**Python · ActivityWatch Local API · LiteDB**
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+- Connected ActivityWatch usage data to Playnite LiteDB records to provide launch links without native tracking.
+- Built startup automation with readable logs that has run reliably for approximately 20 months.
 
 
-## Occupation
+## Work Experience
 
-`1600`
-__Royal Mint__, London
+`June 2021 - August 2021`
+__FatCats__, Rexburg, ID
 
-- Warden
-- Minted coins
+### Custodian
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+- Designed and implemented a cleaning schedule for 3+ team members, restructuring daily workflow and improving efficiency.
+- Guided 2–3 coworkers through unfamiliar tasks and procedures, supporting accurate and consistent work practices.
+- Serviced 4 types of public spaces and surfaces, including glass doors, restrooms, game rooms, and movie theaters, using established cleaning procedures.
+- Evaluated daily facility needs and adjusted cleaning priorities in response to changing operational demands.
+- Partnered with 4+ coworkers to assess facility needs, establish cleaning priorities, and coordinate shared responsibilities.
 
+`June 2020 - August 2020`
+__Countrywide Valley Store__, Rexburg, ID
+
+### Crew Member / Supported Employment Associate
+
+- Disinfected fuel pumps daily using designated cleaning supplies and established safety procedures.
+- Monitored merchandise availability and maintained product accessibility by replenishing shelves following deliveries.
+- Enhanced daily merchandise presentation by arranging products across retail shelves to improve visibility and accessibility.
+- Revised product prices and shelf labels to reflect retail pricing changes and improve information accuracy.
+
+`June 2019 - August 2019`
+__Pizza Pie Cafe__, Rexburg, ID
+
+### Dishwasher / Supported Employment Associate
+
+- Led commercial dishwasher operations to clean and sanitize dishes, utensils, and kitchen equipment.
+- Practiced food safety, sanitation, and cleaning procedures throughout each shift to maintain a hygienic kitchen environment.
+- Collaborated with 5–6 kitchen staff members to prioritize equipment cleaning and support uninterrupted food service.
+- Streamlined kitchen equipment accessibility by arranging clean dishes and utensils for efficient retrieval by staff.
+- Organized systems for 4 end-of-shift cleaning and inspection tasks, including clearing sinks, wiping counters, organizing wash trays, and checking dishwasher detergent levels.
+
+
+## Technical Skills
+
+- **Languages & Libraries:** Python, SQL, HTML, CSS, JavaScript, Polars, Scikit-learn, Lets-Plot, Tkinter
+- **Tools & Systems:** Git, GitHub, VS Code, Quarto, PowerShell, CMD, JSON, YAML, FFmpeg
 
 
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 2026 -->
